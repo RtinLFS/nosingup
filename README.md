@@ -123,6 +123,7 @@ Chat with AI models **without creating an account**:
 | [Slither.io](https://slither.io) | Massively multiplayer snake — nickname only. |
 | [Minesweeper Online](https://minesweeper.online) | Classic minesweeper in the browser. |
 | [skribbl.io](https://skribbl.io) | Draw & guess with friends — nickname only. |
+| [Ant Games](https://antgames.ai) | Original free browser games with no sign-up and no pay-to-win — including 3D warship builder [WARSHIP WORKSHOP](https://antgames.ai/play/warship-workshop/#play), train physics sim [BRIDGE STRESS TEST](https://antgames.ai/play/bridge-stress-test/), arena brawler [SCARECROW SMASHER](https://antgames.ai/play/scarecrow-smasher/), and space survivor roguelite [STAR AGAINST THE DARK](https://antgames.ai/play/star-against-the-dark/). |
 
 
 ## 🖼️ Image Hosting
