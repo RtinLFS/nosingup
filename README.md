@@ -189,6 +189,8 @@ Chat with AI models **without creating an account**:
 | [CentOS Pastebin](https://paste.centos.org) | Stikked is an Open-Source PHP Pastebin, with the aim of keeping a simple and easy to use user interface. It supports adding password, burn on reading, and etc.|
 | [Ir Ubuntu Pastebin](https://paste.ubuntu-ir.org/) | Iranian Ubuntu community pastebin service.  |
 | [IraNet](https://paste.nsprotection.me/) | Pastebin service |
+| [CText](https://ctext.ir/) | share text instantly. Encrypted, password-protected, auto-expiring pastes. |
+
 
 
 
