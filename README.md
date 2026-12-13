@@ -14,6 +14,7 @@
 ## 📖 Contents
 
 - [🤖 AI Chatbots](#-ai-chatbots)
+- [🤖 Uncensored AI Chatbots](#-uncensored-ai-chatbots)
 - [🎨 AI Image Generators](#-ai-image-generators)
 - [🎧 Audio Tools](#-audio-tools)
 - [💻 Code Playgrounds & Dev Tools](#-code-playgrounds--dev-tools)
@@ -44,7 +45,6 @@ Chat with AI models **without creating an account**:
 | Website | Description |
 |---------|-------------|
 | [Duck.ai](https://duck.ai) | 🏆 DuckDuckGo's anonymous AI chat — access GPT-4o mini, Claude Haiku, Llama & Mistral with no account. Chats are not stored. The gold standard of no-signup AI. |
-| [Dolphin Chat](https://chat.dphn.ai/) | Dolphin chat provides Dolphin X1 Nano 8B - uncensored (trained on Llama3.1 8B) for free and without sign-up |
 | [Qwen Chat](https://chat.qwen.ai/) | Chat with Qwen3.7-Plus, Qwen3.8-Max and Qwen3.8-Omni-Flash instantly in guest mode, with no account creation or signup required. |
 | [Inception](https://chat.inceptionlabs.ai/) | An AI chatbot that prioritizes speed with Mercury model. It's itelligence index is better that Claude HAIKU 5.5 and GPT-6 LUNA. |
 | [LMArena](https://lmarena.ai) | Chat with cutting-edge models (GPT, Claude, Gemini, Grok…) for free. Blind side-by-side "battles" power its famous leaderboard. No login needed. |
@@ -56,6 +56,12 @@ Chat with AI models **without creating an account**:
 | [Microsoft Copilot](https://copilot.microsoft.com) | Guest mode available; Microsoft increasingly nudges guests toward sign-in. |
 | [iAsk](https://iask.ai) | AI search engine — ask questions, get instant answers. No account. |
 | [DeepAI Chat](https://deepai.org/chat) | Simple AI chat plus a huge toolbox of AI utilities. Free & limited without account. |
+
+## 🤖 Uncensored AI Chatbots
+| Website | Description |
+|---------|-------------|
+| [Dolphin Chat](https://chat.dphn.ai/) | Dolphin chat provides Dolphin X1 Nano 8B - uncensored (trained on Llama3.1 8B) for free and without sign-up |
+| [Unfiltered AI](https://unfilteredai.ai/) | No-signup uncensored AI available in 46 languages. |
 
 ## 🎨 AI Image Generators
 
