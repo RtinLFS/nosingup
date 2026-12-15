@@ -150,6 +150,7 @@ Chat with AI models **without creating an account**:
 | [OpenCUT](https://opencut.app/) | A free and open source video editor for web, desktop, and mobile. |
 | [Pixlr](https://pixlr.com) | Online photo editor with AI tools. |
 | [Squoosh](https://squoosh.app) | Google's image compressor — runs fully offline in-browser. |
+| [PixelArtHive](https://pixelarthive.com/) | Free browser tool for turning images into pixel art and scaling sprites. Local files stay on the device, with no account required. |
 | [EZGIF](https://ezgif.com) | The complete GIF toolbox: crop, resize, cut, optimize. |
 | [Cobalt](https://cobalt.tools) | Clean, ad-free downloader for video/audio. No account. |
 
