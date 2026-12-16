@@ -63,6 +63,7 @@ Chat with AI models **without creating an account**:
 | [Dolphin Chat](https://chat.dphn.ai/) | Dolphin chat provides Dolphin X1 Nano 8B - uncensored (trained on Llama3.1 8B) for free and without sign-up |
 | [Unfiltered AI](https://unfilteredai.ai/) | No-signup uncensored AI available in 46 languages. |
 | [Ponki Chat](https://ponki.chat/) | No-signup uncensored AI available in 3 Models: Ponki 5.2 (free), Ponki 6.2 (fully uncensored) and Ponki 6.2 Pro (uncensored reasoning model). |
+| [unbottled.ai](https://unbottled.ai/en-GLOBAL/story/abliterated-ai-chat) | Browser chat with uncensored and abliterated models, with a limited monthly guest allowance and no account required. |
 
 ## 🎨 AI Image Generators
 
