@@ -98,6 +98,7 @@ Chat with AI models **without creating an account**:
 | [crontab.guru](https://crontab.guru) | The cron schedule expression editor. |
 | [JSONFormatter](https://jsonformatter.org) | Format/validate/minify JSON & more. |
 | [Transform](https://transform.tools) | Convert between formats (JSON↔TypeScript, YAML↔TOML…). |
+| [Coding Prompts](https://coding-prompts.dev/) | Build and copy coding prompts in English or French without an account. |
 
 
 ## 🎨 Drawing & Whiteboards
