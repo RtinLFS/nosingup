@@ -146,6 +146,7 @@ Chat with AI models **without creating an account**:
 
 | Website | Description |
 |---------|-------------|
+| [SharkFoto Add Subtitles to Video](https://sharkfoto.com/free-tools/video/add-subtitles-to-video/) | Add subtitles to a video in the browser without creating an account. |
 | [Photopea](https://www.photopea.com) | 🏆 Full Photoshop-grade editor in the browser. Free, no login.  |
 | [OpenCUT](https://opencut.app/) | A free and open source video editor for web, desktop, and mobile. |
 | [Pixlr](https://pixlr.com) | Online photo editor with AI tools. |
