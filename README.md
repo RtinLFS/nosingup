@@ -81,6 +81,7 @@ Chat with AI models **without creating an account**:
 |---------|-------------|
 | [Vocal Remover](https://vocalremover.org) | Split songs into vocals & instrumental, free. |
 | [MP3Cut](https://mp3cut.net) | Trim audio in the browser. |
+| [Qilivo Mute Parts of Audio](https://qilivo.com/en/audio/mute-sections/) | Silence selected parts of a recording without changing its duration. |
 | [Online Audio Converter](https://online-audio-converter.com) | Convert to MP3, WAV, FLAC & more. |
 
 
