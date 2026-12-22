@@ -119,6 +119,7 @@ Chat with AI models **without creating an account**:
 | [tmpfiles](https://tmpfiles.org) | Temporary file uploads, auto-deleted after 60 minutes. |
 | [transfer.archivete.am](https://transfer.archivete.am) | Archive Team's Firefox Send fork — encrypted one-time links. |
 | [Filebin](https://transfer.archivete.am) | Filebin is a file sharing web application that aims to be convenient and easy to use. [License:BSD 3-clause](https://filebin.net/about) |
+| [SkipLogin](https://skiplogin.com) | Temporary page for text and up to 7 files (500 MB) with a link you name. Auto-deleted after 10 minutes to 7 days. |
 
 ## 🎮 Games
 
