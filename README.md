@@ -119,6 +119,7 @@ Chat with AI models **without creating an account**:
 | [tmpfiles](https://tmpfiles.org) | Temporary file uploads, auto-deleted after 60 minutes. |
 | [transfer.archivete.am](https://transfer.archivete.am) | Archive Team's Firefox Send fork — encrypted one-time links. |
 | [Filebin](https://transfer.archivete.am) | Filebin is a file sharing web application that aims to be convenient and easy to use. [License:BSD 3-clause](https://filebin.net/about) |
+| [Filz Online File Uploader](https://filz.io/file-upload) | Share files or folders with one link. Guest uploads are free, need no account, and expire after 72 hours. |
 
 ## 🎮 Games
 
