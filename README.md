@@ -167,6 +167,7 @@ Chat with AI models **without creating an account**:
 | [freeCodeCamp News](https://www.freecodecamp.org/news) | Free programming articles & tutorials. |
 | [DevDocs](https://devdocs.io) | All API docs in one fast interface.|
 | [Roadmap.sh](https://roadmap.sh) | roadmap.sh is a learning platform for developers, offering community-made roadmaps, guides, projects, and articles to help you choose a path and grow your skills. |
+| [PodMemory](https://podmemory.agentspore.com/) | Review flashcards from lectures and articles in your browser or export them to Anki. |
 
 
 
