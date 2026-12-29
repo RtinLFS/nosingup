@@ -271,6 +271,7 @@ Chat with AI models **without creating an account**:
 | [DNSChecker](https://dnschecker.org) | Global DNS propagation checker. |
 | [MXToolbox](https://mxtoolbox.com) | Email & DNS diagnostics (MX, SPF, blacklist). |
 | [watch2gether](https://www.watch2gether.com) | Watch videos together, synced, no account. |
+| [Online Ctrl+H](https://ctrlh.pages.dev/) | Free find and replace text online with regex, match case, whole word and per-line mode; runs in your browser, no sign-up. |
 
 ---
 
