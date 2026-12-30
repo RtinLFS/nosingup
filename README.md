@@ -130,6 +130,7 @@ Chat with AI models **without creating an account**:
 | [Slither.io](https://slither.io) | Massively multiplayer snake — nickname only. |
 | [Minesweeper Online](https://minesweeper.online) | Classic minesweeper in the browser. |
 | [skribbl.io](https://skribbl.io) | Draw & guess with friends — nickname only. |
+ | [KeyBench](https://typingtestfree.online/) | Free typing test measuring WPM, accuracy, consistency and weak keys. No signup. |
 
 
 ## 🖼️ Image Hosting
