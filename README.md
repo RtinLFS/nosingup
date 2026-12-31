@@ -56,6 +56,7 @@ Chat with AI models **without creating an account**:
 | [Microsoft Copilot](https://copilot.microsoft.com) | Guest mode available; Microsoft increasingly nudges guests toward sign-in. |
 | [iAsk](https://iask.ai) | AI search engine — ask questions, get instant answers. No account. |
 | [DeepAI Chat](https://deepai.org/chat) | Simple AI chat plus a huge toolbox of AI utilities. Free & limited without account. |
+| [Seb AI](https://sebaioffical.lovable.app) | Free AI chat assistant by Seb AI Inc, no sign-up needed; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, SebImage image generation, API with tool calling and reasoning supported, Seb AI Studio at https://sebaioffical.lovable.app/webstudio. All models trained by Seb AI Inc. |
 
 ## 🤖 Uncensored AI Chatbots
 | Website | Description |
